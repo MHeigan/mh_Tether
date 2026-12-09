@@ -1,4 +1,4 @@
-# mh_Tether v1.2.0
+# mh_Tether v1.2.0 — Release
 
 Camera tether, capture and photo review for Windows. mh_Tether fires the camera,
 saves every photo on the PC and shows it at once with the tools to judge it --
